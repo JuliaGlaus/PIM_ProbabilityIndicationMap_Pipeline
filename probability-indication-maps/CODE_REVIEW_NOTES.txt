@@ -1,0 +1,50 @@
+PAPER-TO-CODE CHECK
+===================
+
+The manuscript is treated as the specification.
+
+Implemented checks:
+
+1. Frequency weighting
+   Equal initial weighting of predicted scenarios; repeated scenario classes
+   are combined by relative frequency.
+
+2. Frequency probability
+   Weighted sum of binary hit indicators.
+
+3. Stability index
+   S_n = tau_p / (rho g D sin(alpha)).
+
+4. ERF mapping
+   Appendix B values are used exactly:
+       S50 = 1.5
+       sigma_S = 0.25
+
+5. Stability aggregation
+   Eq. (6) uses contributions p_j,i / N.
+
+6. Stability hit probability
+   Eq. (8) is implemented as one complement-of-product across all
+   scenario-class / release-area combinations.
+
+7. Hit thresholds
+   Core: 0.10 m.
+   Powder cloud: 0.5 kPa.
+
+8. Probability units
+   Calculation and GeoTIFF output: 0 to 1.
+   Figures/reporting: multiply by 100 and label [%].
+
+9. Data acquisition
+   Forecast and snow-cover acquisition are kept outside the core calculation.
+   The standardized scenario table is the interface.
+
+POINT THAT REMAINS EXPLICIT RATHER THAN GUESSED
+-----------------------------------------------
+The manuscript describes two physical release types (fresh snow and buried
+weak layer), wind-drift additions of 0.25/0.50 m where relevant, and an
+additional warmer/colder temperature scenario. It does not fully spell out in
+the equations how multiple temperature variants of the same fracture-depth
+class are collapsed. The repository therefore retains each predicted
+simulation condition as an input scenario and does not invent another
+normalization rule beyond the equal-scenario weighting described in the paper.

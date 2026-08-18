@@ -1,0 +1,4 @@
+Put individual-PRA simulation rasters here.
+
+case_s060t080_r264499_maxCoreHeight.tif
+case_s060t080_r264499_MaxPowderPress.tif

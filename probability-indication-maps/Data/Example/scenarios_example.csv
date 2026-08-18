@@ -1,0 +1,4 @@
+date,station,scenario_type,scenario_key,fracture_depth_cm,temperature_c,slab_depth_slope_normal_m,density_kg_m3,shear_strength_kpa
+2025-01-28,STATION_A,fresh_snow,s060t080,60,-8,0.60,180,0.75
+2025-01-28,STATION_B,buried_weak_layer,s090t070,90,-7,0.90,220,1.10
+2025-01-28,STATION_C,fresh_snow,s060t080,60,-8,0.60,175,0.72
